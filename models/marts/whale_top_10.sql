@@ -1,3 +1,5 @@
+{{config(materialized='view')}}
+
 WITH BASE AS 
 (
 select
